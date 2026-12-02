@@ -5,69 +5,48 @@ import 'package:hive/Pages/create_note.dart';
 import 'package:hive/l10n/app_localization.dart';
 import 'package:hive/models/note.dart';
 import 'package:hive_ce/hive_ce.dart';
+import 'package:hive_ce_flutter/hive_flutter.dart';
+import 'package:hive_ce_flutter/adapters.dart';
 
 class HomePage extends StatefulWidget {
   const HomePage({super.key});
-
   @override
   State<HomePage> createState() => _HomePageState();
 }
 
 class _HomePageState extends State<HomePage> {
+  final box = Hive.box<Note>('notes');
+  final allfetchedNotes = box.values.toList();
   @override
   Widget build(BuildContext context) {
     final l10n = AppLocalizations.of(context);
     return Scaffold(
       appBar: AppBar(
         title: Text(l10n!.homepage),
-        backgroundColor: const Color.fromARGB(255, 13, 111, 156),
+        backgroundColor: const Color.fromARGB(173, 255, 155, 6),
       ),
       body: Column(
-        mainAxisAlignment: MainAxisAlignment.center,
+        mainAxisAlignment: MainAxisAlignment.start,
         children: [
-          Row(
-            mainAxisAlignment: MainAxisAlignment.spaceEvenly,
-            children: [
-              MaterialButton(
-                onPressed: () {
-                  final box = Hive.box('test');
-                  //   We store 2 piece of information in our box
-                  box.add(
-                    Note(
-                      title: "Writting email",
-                      content: "email for someone",
-                      completed: false,
-                    ),
-                  );
-                  box.put('age', 90);
-                },
-                color: const Color.fromARGB(255, 27, 122, 134),
-                child: Text(l10n.homepage),
+          Text('All Notes'),
+          Expanded(
+            child: GridView.builder(
+              itemCount: allfetchedNotes.length,
+              gridDelegate: SliverGridDelegateWithFixedCrossAxisCount(
+                crossAxisCount: 2,
+                crossAxisSpacing: 5,
+                mainAxisSpacing: 5,
               ),
-              MaterialButton(
-                onPressed: () {
-                  final box = Hive.box('test');
-                  dynamic name = box.get('name');
-                  print(name);
-                },
-                color: const Color.fromARGB(255, 32, 122, 134),
-                child: Text('Read'),
-              ),
-              MaterialButton(
-                onPressed: () {
-                  final box = Hive.box('test');
-                  //   delete: For deleting one item
-                  box.delete('name');
-                  //   clear: For deleting all the item in our box
-                },
-                color: const Color.fromARGB(255, 40, 134, 146),
-                child: Text('Delete'),
-              ),
-            ],
+              itemBuilder: (context, index) {
+                final currentNote = allfetchedNotes[index];
+                return Card(child: Column(children: [Text(currentNote.title)]));
+              },
+            ),
           ),
         ],
       ),
       floatingActionButton: FloatingActionButton(
+        backgroundColor: Color.fromARGB(255, 255, 204, 129),
         onPressed: () {
           Navigator.push(
             context,

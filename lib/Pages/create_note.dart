@@ -19,6 +19,9 @@ class _CreateNoteState extends State<CreateNote> {
     if (_formKey.currentState!.validate()) {
       final box = Hive.box('notes');
       box.add(Note(title: title.text, content: content.text, completed: false));
+      ScaffoldMessenger.of(
+        context,
+      ).showSnackBar(SnackBar(content: Text('a note inserted succesfully')));
     }
   }
 
@@ -27,7 +30,10 @@ class _CreateNoteState extends State<CreateNote> {
     final l10n = AppLocalizations.of(context);
     return Scaffold(
       appBar: AppBar(
-        title: Text(l10n!.createnote_appbar),
+        title: Text(
+          l10n!.createnote_appbar,
+          style: TextStyle(color: Color.fromARGB(255, 255, 155, 6)),
+        ),
         actions: [
           MaterialButton(onPressed: handleSave, child: Icon(Icons.check)),
         ],
@@ -39,44 +45,41 @@ class _CreateNoteState extends State<CreateNote> {
             children: [
               Container(
                 color: Colors.white,
+                padding: EdgeInsets.all(12),
                 child: Form(
                   key: _formKey,
                   child: Column(
                     children: [
                       TextFormField(
                         controller: title,
-                        validator: (value) {
-                          if (value!.length == 0 && value.isEmpty) {
-                            return "must not be null";
-                          }
-                          if (value.length < 4) {
-                            return "must be more than 8";
-                          }
-                        },
                         decoration: InputDecoration(
-                          border: OutlineInputBorder(),
                           enabledBorder: UnderlineInputBorder(),
-                          hintText: l10n!.title_hint,
+                          hintText: l10n.title_hint,
                         ),
-                      ),
-                      SizedBox(height: 15),
-                      TextFormField(
-                        expands: true,
-                        maxLines: null,
-                        minLines: null,
                         validator: (value) {
                           if (value!.length == 0 && value.isEmpty) {
-                            return "must not be null";
+                            return "title is Required";
                           }
-                          if (value.length < 8) {
-                            return "must be more than 8";
+                          if (value.length < 3) {
+                            return "title mast be at lest 4 Chars";
                           }
                         },
-                        controller: content,
-                        decoration: InputDecoration(
-                          enabledBorder: UnderlineInputBorder(),
-                          border: OutlineInputBorder(),
-                          hintText: l10n!.content_hint,
+                      ),
+                      SizedBox(height: 20),
+                      Container(
+                        height: 300,
+                        child: Expanded(
+                          child: TextFormField(
+                            controller: content,
+                            expands: true,
+                            minLines: null,
+                            maxLines: null,
+                            textAlignVertical: TextAlignVertical.top,
+                            decoration: InputDecoration(
+                              hintText: l10n.content_hint,
+                              border: OutlineInputBorder(),
+                            ),
+                          ),
                         ),
                       ),
                     ],

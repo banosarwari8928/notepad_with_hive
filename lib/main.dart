@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_localizations/flutter_localizations.dart';
 import 'package:hive/Pages/homePage.dart';
 import 'package:hive/l10n/app_localization.dart';
+import 'package:hive/models/note.dart';
 import 'package:hive/provider/theme-provider.dart';
 import 'package:hive_ce/hive.dart';
 import 'package:hive_ce_flutter/adapters.dart';
@@ -11,7 +12,8 @@ void main() async {
   // ensureInitialized: For being sure that we initialize the database we call this function
   WidgetsFlutterBinding.ensureInitialized();
   await Hive.initFlutter();
-  await Hive.openBox('notes'); //For making box
+  Hive.registerAdapter(NoteAdapter());
+  await Hive.openBox<Note>('notes');
   runApp(
     ChangeNotifierProvider(
       create: (context) => ThemeProvider(),

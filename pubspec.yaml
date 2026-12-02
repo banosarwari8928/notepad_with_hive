@@ -68,8 +68,8 @@ flutter:
   generate: true 
 
   # To add assets to your application, add an assets section, like this:
-  assets:
-    - assets/l10n/
+  # assets:
+  #   - assets/l10n/
 
   # An image asset can refer to one or more resolution-specific "variants", see
   # https://flutter.dev/to/resolution-aware-images
