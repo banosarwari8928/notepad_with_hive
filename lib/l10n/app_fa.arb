@@ -1,9 +1,11 @@
 {
     "@@locale":"fa",
-    "homepage":"به خانه خوش آمدید",
-            "createnote_appbar":"New Note",
-        "title_hint":"Title",
-        "content_hint":"More details",
-        "createnote_button":"Save"
+    "homepageAppbar":"یاداشت ",
+        "homepageTitle":"تمام یاداشت ها",
+    "homepageDescription":"یادداشت ها نظر به اولویت بندی",
+            "createnote_appbar":"یادداشت جدید",
+        "title_hint":"عنوان",
+        "content_hint":"جزیات",
+        "createnote_button":"ذخیره"
     
 }
