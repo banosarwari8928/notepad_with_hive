@@ -31,13 +31,25 @@ class _HomePageState extends State<HomePage> {
     final l10n = AppLocalizations.of(context);
     return Scaffold(
       appBar: AppBar(
-        title: Text(l10n!.homepage),
+        title: Text(l10n!.homepageAppbar),
         backgroundColor: const Color.fromARGB(173, 255, 155, 6),
       ),
       body: Column(
         mainAxisAlignment: MainAxisAlignment.start,
         children: [
-          Text('All Notes'),
+          ElevatedButton(
+            onPressed: () async {
+              var box = Hive.box('notes');
+              await box.clear();
+
+              // اختیاری: نمایش پیام به کاربر پس از حذف
+              ScaffoldMessenger.of(
+                context,
+              ).showSnackBar(SnackBar(content: Text('تمام اطلاعات پاک شد')));
+            },
+            child: Text('پاک کردن جدول'),
+          ),
+          Text(l10n.homepageTitle),
           Expanded(
             child: GridView.builder(
               itemCount: allfetchedNotes.length,
