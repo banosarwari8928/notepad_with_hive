@@ -42,7 +42,7 @@ class _HomePageState extends State<HomePage> {
                   box.put('age', 90);
                 },
                 color: const Color.fromARGB(255, 27, 122, 134),
-                child: Text(l10n.homePage),
+                child: Text(l10n.homepage),
               ),
               MaterialButton(
                 onPressed: () {
@@ -60,7 +60,7 @@ class _HomePageState extends State<HomePage> {
                   box.delete('name');
                   //   clear: For deleting all the item in our box
                 },
-                color: const Color.fromARGB(255, 39, 131, 143),
+                color: const Color.fromARGB(255, 40, 134, 146),
                 child: Text('Delete'),
               ),
             ],

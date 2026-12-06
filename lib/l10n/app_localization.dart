@@ -117,6 +117,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'More details'**
   String get content_hint;
+
+  /// No description provided for @createnote_button.
+  ///
+  /// In en, this message translates to:
+  /// **'Save'**
+  String get createnote_button;
 }
 
 class _AppLocalizationsDelegate

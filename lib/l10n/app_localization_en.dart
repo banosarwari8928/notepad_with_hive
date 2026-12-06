@@ -19,4 +19,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get content_hint => 'More details';
+
+  @override
+  String get createnote_button => 'Save';
 }

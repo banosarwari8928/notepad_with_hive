@@ -3,7 +3,7 @@
     "homepage":"Hi welcome to homepage",
             "createnote_appbar":"New Note",
         "title_hint":"Title",
-        "content_hint":"More details"
+        "content_hint":"More details",
         "createnote_button":"Save"
     
 }
