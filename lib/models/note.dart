@@ -10,11 +10,11 @@ class Note extends HiveObject {
   @HiveField(2)
   bool completed;
   @HiveField(3)
-  DateTime? created_at;
+  DateTime? createdAt;
   Note({
     required this.title,
     required this.content,
     required this.completed,
-    DateTime? created_at,
-  }) : created_at = created_at ?? DateTime.now();
+    DateTime? createdAt,
+  }) : createdAt = createdAt ?? DateTime.now();
 }

@@ -27,7 +27,7 @@ class _CreateNoteState extends State<CreateNote> {
     final l10n = AppLocalizations.of(context);
     return Scaffold(
       appBar: AppBar(
-        title: Text(l10n.createnote_appbar),
+        title: Text(l10n!.createnote_appbar),
         actions: [
           MaterialButton(onPressed: handleSave, child: Icon(Icons.check)),
         ],

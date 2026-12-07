@@ -19,7 +19,7 @@ class _HomePageState extends State<HomePage> {
     final l10n = AppLocalizations.of(context);
     return Scaffold(
       appBar: AppBar(
-        title: Text(l10n.homepage),
+        title: Text(l10n!.homepage),
         backgroundColor: const Color.fromARGB(255, 13, 111, 156),
       ),
       body: Column(
