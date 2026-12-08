@@ -16,18 +16,40 @@ class HomePage extends StatefulWidget {
 
 class _HomePageState extends State<HomePage> {
   final box = Hive.box<Note>('notes');
+  late List<Note> allfetchedNotes;
+  @override
+  void initState() {
+    // TODO: implement initState
+    super.initState();
+    setState(() {
+      allfetchedNotes = box.values.toList();
+    });
+  }
+
   @override
   Widget build(BuildContext context) {
     final l10n = AppLocalizations.of(context);
     return Scaffold(
       appBar: AppBar(
-        title: Text(l10n!.homepage),
+        title: Text(l10n!.homepageAppbar),
         backgroundColor: const Color.fromARGB(173, 255, 155, 6),
       ),
       body: Column(
         mainAxisAlignment: MainAxisAlignment.start,
         children: [
-          Text('All Notes'),
+          ElevatedButton(
+            onPressed: () async {
+              var box = Hive.box('notes');
+              await box.clear();
+
+              // اختیاری: نمایش پیام به کاربر پس از حذف
+              ScaffoldMessenger.of(
+                context,
+              ).showSnackBar(SnackBar(content: Text('تمام اطلاعات پاک شد')));
+            },
+            child: Text('پاک کردن جدول'),
+          ),
+          Text(l10n.homepageTitle),
           Expanded(
             child: GridView.builder(
               itemCount: allfetchedNotes.length,

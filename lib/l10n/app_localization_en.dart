@@ -9,7 +9,13 @@ class AppLocalizationsEn extends AppLocalizations {
   AppLocalizationsEn([String locale = 'en']) : super(locale);
 
   @override
-  String get homepage => 'Hi welcome to homepage';
+  String get homepageAppbar => 'Note';
+
+  @override
+  String get homepageTitle => 'Notes';
+
+  @override
+  String get homepageDescription => 'Notes sorted based on priority';
 
   @override
   String get createnote_appbar => 'New Note';

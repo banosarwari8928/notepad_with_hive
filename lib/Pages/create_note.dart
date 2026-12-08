@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:hive/l10n/app_localization.dart';
-import 'package:hive/l10n/app_localization_en.dart';
+// import 'package:hive/l10n/app_localization_en.dart';
 import 'package:hive/models/note.dart';
 import 'package:hive_ce/hive.dart';
 
