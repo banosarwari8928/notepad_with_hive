@@ -35,21 +35,12 @@ class _HomePageState extends State<HomePage> {
         backgroundColor: const Color.fromARGB(173, 255, 155, 6),
       ),
       body: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
         mainAxisAlignment: MainAxisAlignment.start,
         children: [
-          ElevatedButton(
-            onPressed: () async {
-              var box = Hive.box('notes');
-              await box.clear();
-
-              // اختیاری: نمایش پیام به کاربر پس از حذف
-              ScaffoldMessenger.of(
-                context,
-              ).showSnackBar(SnackBar(content: Text('تمام اطلاعات پاک شد')));
-            },
-            child: Text('پاک کردن جدول'),
-          ),
           Text(l10n.homepageTitle),
+          SizedBox(height: 8),
+          Text(l10n.homepageDescription),
           Expanded(
             child: GridView.builder(
               itemCount: allfetchedNotes.length,
