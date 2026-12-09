@@ -18,22 +18,22 @@ class AppLocalizationsPs extends AppLocalizations {
   String get homepageDescription => 'یادداشت ها نظر به اولویت بندی';
 
   @override
-  String get drawerHeader => 'Note';
+  String get drawerHeader => 'یادداشت';
 
   @override
-  String get drawerHome => 'Home';
+  String get drawerHome => 'صفحه اصلی';
 
   @override
-  String get drawerCreate => 'Create Note';
+  String get drawerCreate => 'یادداشت جدید';
 
   @override
-  String get drawerManage => 'Manage Note';
+  String get drawerManage => 'مدیریت یادداشت';
 
   @override
-  String get drawerTheme => 'Theme';
+  String get drawerTheme => 'زمینه';
 
   @override
-  String get drawerLang => 'Language';
+  String get drawerLang => 'زبان';
 
   @override
   String get createnote_appbar => 'یادداشت جدید';

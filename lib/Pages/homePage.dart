@@ -31,7 +31,7 @@ class _HomePageState extends State<HomePage> {
     return Scaffold(
       appBar: AppBar(
         foregroundColor: Colors.white,
-        backgroundColor: Colors.deepPurple,
+        backgroundColor: Colors.pink.shade50,
         title: Text(l10n!.homepageAppBar),
       ),
       body: Padding(
@@ -68,8 +68,8 @@ class _HomePageState extends State<HomePage> {
                       color: Theme.of(context).colorScheme.secondary,
                       border: Border.all(
                         color: currentNote.completed
-                            ? Colors.green
-                            : Colors.red,
+                            ? Colors.green.shade700
+                            : Colors.red.shade500,
                         width: 2,
                       ),
                       borderRadius: BorderRadius.circular(12),
