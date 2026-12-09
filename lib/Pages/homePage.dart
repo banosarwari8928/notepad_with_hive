@@ -32,7 +32,7 @@ class _HomePageState extends State<HomePage> {
       appBar: AppBar(
         foregroundColor: Colors.white,
         backgroundColor: Colors.deepPurple,
-        title: Text(l10n!.homepageAppbar),
+        title: Text(l10n!.homepageAppBar),
       ),
       body: Padding(
         padding: const EdgeInsets.all(8.0),

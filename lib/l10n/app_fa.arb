@@ -1,7 +1,7 @@
 {
     "@@locale":"fa",
-    "homepageAppbar":"یاداشت ",
-        "homepageTitle":"تمام یاداشت ها",
+  "homepageAppBar": "نوت ها ",
+    "homepageTitle":"تمام یاداشت ها",
     "homepageDescription":"یادداشت ها نظر به اولویت بندی",
     "drawerHeader": "یادداشت",
   "drawerHome": "صفحه اصلی",

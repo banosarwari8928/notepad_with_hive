@@ -39,60 +39,58 @@ class _CreateNoteState extends State<CreateNote> {
     final l10n = AppLocalizations.of(context);
     return Scaffold(
       appBar: AppBar(
-        title: Text(
-          l10n!.createnote_appbar,
-          style: const TextStyle(color: Color.fromARGB(255, 255, 155, 6)),
-        ),
+        title: Text(l10n!.createnote_appbar),
         actions: [
-          IconButton(onPressed: handleSave, icon: const Icon(Icons.check)),
+          MaterialButton(onPressed: handleSave, child: Icon(Icons.check)),
         ],
       ),
-      body: SingleChildScrollView(
-        child: Padding(
-          padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 20),
-          child: Container(
-            color: Colors.white,
-            padding: const EdgeInsets.all(12),
-            child: Form(
+
+      body: Padding(
+        padding: EdgeInsets.symmetric(horizontal: 14, vertical: 20),
+        child: Column(
+          children: [
+            Form(
               key: _formKey,
               child: Column(
                 children: [
                   TextFormField(
                     controller: title,
+                    validator: (value) {
+                      if (value!.length == 0 && value.isEmpty) {
+                        return "title is required";
+                      }
+                      if (value.length < 4) {
+                        return "title must be at least 4 chars";
+                      }
+                    },
                     decoration: InputDecoration(
-                      enabledBorder: const UnderlineInputBorder(),
+                      enabledBorder: UnderlineInputBorder(),
                       hintText: l10n.title_hint,
                     ),
-                    validator: (value) {
-                      if (value == null || value.trim().isEmpty) {
-                        return "Title is required";
-                      }
-                      if (value.trim().length < 3) {
-                        return "Title must be at least 3 chars";
-                      }
-                      return null;
-                    },
                   ),
-                  const SizedBox(height: 20),
+                  SizedBox(height: 15),
 
-                  SizedBox(
-                    height: 300,
-                    child: TextFormField(
-                      controller: content,
-                      expands: true,
-                      minLines: null,
-                      maxLines: null,
-                      textAlignVertical: TextAlignVertical.top,
-                      decoration: InputDecoration(
-                        hintText: l10n.content_hint,
-                        border: const OutlineInputBorder(),
-                      ),
+                  TextFormField(
+                    maxLines: 9,
+                    minLines: 4,
+
+                    validator: (value) {
+                      if (value!.length == 0 && value.isEmpty) {
+                        return "Content is required";
+                      }
+                      if (value.length < 8) {
+                        return "Content must be at least 8 chars";
+                      }
+                    },
+                    controller: content,
+                    decoration: InputDecoration(
+                      hintText: l10n.content_hint,
                     ),
                   ),
                 ],
               ),
             ),
-          ),
+          ],
         ),
       ),
     );

@@ -1,6 +1,6 @@
 {
     "@@locale":"fa",
-    "homepageAppbar":"یاداشت ",
+  "homepageAppBar": "Notes",
         "homepageTitle":"تمام یاداشت ها",
     "homepageDescription":"یادداشت ها نظر به اولویت بندی",
     "drawerHeader": "یادداشت",
