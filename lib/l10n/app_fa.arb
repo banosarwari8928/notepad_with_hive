@@ -3,9 +3,14 @@
     "homepageAppbar":"یاداشت ",
         "homepageTitle":"تمام یاداشت ها",
     "homepageDescription":"یادداشت ها نظر به اولویت بندی",
+    "drawerHeader": "یادداشت",
+  "drawerHome": "صفحه اصلی",
+  "drawerCreate": "یادداشت جدید",
+  "drawerManage": "مدیریت یادداشت",
+  "drawerTheme": "زمینه",
+  "drawerLang": "زبان",
             "createnote_appbar":"یادداشت جدید",
         "title_hint":"عنوان",
         "content_hint":"جزیات",
         "createnote_button":"ذخیره"
-    
-}
+    }

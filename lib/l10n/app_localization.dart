@@ -100,28 +100,64 @@ abstract class AppLocalizations {
     Locale('ps'),
   ];
 
-  /// No description provided for @homepageAppbar.
+  /// No description provided for @homepageAppBar.
   ///
   /// In en, this message translates to:
-  /// **'Note'**
-  String get homepageAppbar;
+  /// **'Notes'**
+  String get homepageAppBar;
 
   /// No description provided for @homepageTitle.
   ///
   /// In en, this message translates to:
-  /// **'Notes'**
+  /// **'All Notes'**
   String get homepageTitle;
 
   /// No description provided for @homepageDescription.
   ///
   /// In en, this message translates to:
-  /// **'Notes sorted based on priority'**
+  /// **'Notes based on their priority'**
   String get homepageDescription;
+
+  /// No description provided for @drawerHeader.
+  ///
+  /// In en, this message translates to:
+  /// **'Note'**
+  String get drawerHeader;
+
+  /// No description provided for @drawerHome.
+  ///
+  /// In en, this message translates to:
+  /// **'Home'**
+  String get drawerHome;
+
+  /// No description provided for @drawerCreate.
+  ///
+  /// In en, this message translates to:
+  /// **'Create Note'**
+  String get drawerCreate;
+
+  /// No description provided for @drawerManage.
+  ///
+  /// In en, this message translates to:
+  /// **'Manage Note'**
+  String get drawerManage;
+
+  /// No description provided for @drawerTheme.
+  ///
+  /// In en, this message translates to:
+  /// **'Theme'**
+  String get drawerTheme;
+
+  /// No description provided for @drawerLang.
+  ///
+  /// In en, this message translates to:
+  /// **'Language'**
+  String get drawerLang;
 
   /// No description provided for @createnote_appbar.
   ///
   /// In en, this message translates to:
-  /// **'New Note'**
+  /// **'Create New Note'**
   String get createnote_appbar;
 
   /// No description provided for @title_hint.
@@ -133,7 +169,7 @@ abstract class AppLocalizations {
   /// No description provided for @content_hint.
   ///
   /// In en, this message translates to:
-  /// **'More details'**
+  /// **'Content'**
   String get content_hint;
 
   /// No description provided for @createnote_button.

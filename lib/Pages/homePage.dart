@@ -52,7 +52,7 @@ class _HomePageState extends State<HomePage> {
             SizedBox(height: 25),
             Expanded(
               child: GridView.builder(
-                itemCount: allNotes.length,
+                itemCount: allfetchedNotes.length,
                 gridDelegate: SliverGridDelegateWithFixedCrossAxisCount(
                   mainAxisExtent: 120,
                   crossAxisCount: 2,
@@ -60,14 +60,14 @@ class _HomePageState extends State<HomePage> {
                   mainAxisSpacing: 5,
                 ),
                 itemBuilder: ((context, index) {
-                  final currentNote = allNotes[index];
+                  final currentNote = allfetchedNotes[index];
                   return Container(
                     width: double.infinity,
                     height: 40,
                     decoration: BoxDecoration(
                       color: Theme.of(context).colorScheme.secondary,
                       border: Border.all(
-                        color: currentNote.Compleated
+                        color: currentNote.completed
                             ? Colors.green
                             : Colors.red,
                         width: 2,
@@ -89,7 +89,7 @@ class _HomePageState extends State<HomePage> {
                           ),
                           SizedBox(height: 8),
                           Text(
-                            currentNote.Content,
+                            currentNote.content,
                             style: TextStyle(
                               overflow: TextOverflow.ellipsis,
                               color: Colors.grey.shade200,

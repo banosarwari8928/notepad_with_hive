@@ -9,22 +9,40 @@ class AppLocalizationsEn extends AppLocalizations {
   AppLocalizationsEn([String locale = 'en']) : super(locale);
 
   @override
-  String get homepageAppbar => 'Note';
+  String get homepageAppBar => 'Notes';
 
   @override
-  String get homepageTitle => 'Notes';
+  String get homepageTitle => 'All Notes';
 
   @override
-  String get homepageDescription => 'Notes sorted based on priority';
+  String get homepageDescription => 'Notes based on their priority';
 
   @override
-  String get createnote_appbar => 'New Note';
+  String get drawerHeader => 'Note';
+
+  @override
+  String get drawerHome => 'Home';
+
+  @override
+  String get drawerCreate => 'Create Note';
+
+  @override
+  String get drawerManage => 'Manage Note';
+
+  @override
+  String get drawerTheme => 'Theme';
+
+  @override
+  String get drawerLang => 'Language';
+
+  @override
+  String get createnote_appbar => 'Create New Note';
 
   @override
   String get title_hint => 'Title';
 
   @override
-  String get content_hint => 'More details';
+  String get content_hint => 'Content';
 
   @override
   String get createnote_button => 'Save';

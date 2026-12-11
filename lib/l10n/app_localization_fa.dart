@@ -9,13 +9,31 @@ class AppLocalizationsFa extends AppLocalizations {
   AppLocalizationsFa([String locale = 'fa']) : super(locale);
 
   @override
-  String get homepageAppbar => 'یاداشت ';
+  String get homepageAppBar => 'Notes';
 
   @override
   String get homepageTitle => 'تمام یاداشت ها';
 
   @override
   String get homepageDescription => 'یادداشت ها نظر به اولویت بندی';
+
+  @override
+  String get drawerHeader => 'Note';
+
+  @override
+  String get drawerHome => 'Home';
+
+  @override
+  String get drawerCreate => 'Create Note';
+
+  @override
+  String get drawerManage => 'Manage Note';
+
+  @override
+  String get drawerTheme => 'Theme';
+
+  @override
+  String get drawerLang => 'Language';
 
   @override
   String get createnote_appbar => 'یادداشت جدید';
