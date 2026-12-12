@@ -1,0 +1,35 @@
+import 'package:flutter/material.dart';
+import 'package:flutter_localizations/flutter_localizations.dart';
+import 'package:hive/Pages/homePage.dart';
+import 'package:hive_ce/hive.dart';
+import 'package:hive_ce_flutter/adapters.dart';
+
+void main() async {
+  // ensureInitialized: For being sure that we initialize the database we call this function
+  WidgetsFlutterBinding.ensureInitialized();
+  await Hive.initFlutter();
+  await Hive.openBox('test'); //For making box
+  runApp(MyApp());
+}
+
+class MyApp extends StatelessWidget {
+  const MyApp({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    return MaterialApp(
+      locale: Locale('en'),
+      supportedLocales: [Locale('en'), Locale('fa'), Locale('ps')],
+      localizationsDelegates: [
+        AppLocalizations.delegate,
+        // 3 classes
+        GlobalMaterialLocalizations.delegate, //Icons of our application
+        GlobalWidgetsLocalizations.delegate, //Our content
+        GlobalCupertinoLocalizations.delegate, //And our cupertino icons
+      ],
+
+      debugShowCheckedModeBanner: false,
+      home: HomePage(),
+    );
+  }
+}
