@@ -19,7 +19,6 @@ class _HomePageState extends State<HomePage> {
   late List<Note> allfetchedNotes;
   @override
   void initState() {
-    // TODO: implement initState
     super.initState();
     setState(() {
       allfetchedNotes = box.values.toList();
@@ -31,41 +30,89 @@ class _HomePageState extends State<HomePage> {
     final l10n = AppLocalizations.of(context);
     return Scaffold(
       appBar: AppBar(
+        foregroundColor: Colors.white,
+        backgroundColor: Colors.deepPurple,
         title: Text(l10n!.homepageAppbar),
-        backgroundColor: const Color.fromARGB(173, 255, 155, 6),
       ),
-      body: Column(
-        crossAxisAlignment: CrossAxisAlignment.start,
-        mainAxisAlignment: MainAxisAlignment.start,
-        children: [
-          Text(l10n.homepageTitle),
-          SizedBox(height: 8),
-          Text(l10n.homepageDescription),
-          Expanded(
-            child: GridView.builder(
-              itemCount: allfetchedNotes.length,
-              gridDelegate: SliverGridDelegateWithFixedCrossAxisCount(
-                crossAxisCount: 2,
-                crossAxisSpacing: 5,
-                mainAxisSpacing: 5,
+      body: Padding(
+        padding: const EdgeInsets.all(8.0),
+        child: Column(
+          mainAxisAlignment: MainAxisAlignment.start,
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            Text(
+              l10n.homepageTitle,
+              style: TextStyle(
+                fontSize: 20,
+                overflow: TextOverflow.ellipsis,
+                fontWeight: FontWeight.w800,
               ),
-              itemBuilder: (context, index) {
-                final currentNote = allfetchedNotes[index];
-                return Card(child: Column(children: [Text(currentNote.title)]));
-              },
             ),
-          ),
-        ],
+            Text(l10n.homepageDescription),
+            SizedBox(height: 25),
+            Expanded(
+              child: GridView.builder(
+                itemCount: allNotes.length,
+                gridDelegate: SliverGridDelegateWithFixedCrossAxisCount(
+                  mainAxisExtent: 120,
+                  crossAxisCount: 2,
+                  crossAxisSpacing: 5,
+                  mainAxisSpacing: 5,
+                ),
+                itemBuilder: ((context, index) {
+                  final currentNote = allNotes[index];
+                  return Container(
+                    width: double.infinity,
+                    height: 40,
+                    decoration: BoxDecoration(
+                      color: Theme.of(context).colorScheme.secondary,
+                      border: Border.all(
+                        color: currentNote.Compleated
+                            ? Colors.green
+                            : Colors.red,
+                        width: 2,
+                      ),
+                      borderRadius: BorderRadius.circular(12),
+                    ),
+                    child: Padding(
+                      padding: const EdgeInsets.all(8.0),
+                      child: Column(
+                        crossAxisAlignment: CrossAxisAlignment.start,
+                        children: [
+                          Text(
+                            currentNote.title,
+                            style: TextStyle(
+                              color: Colors.white,
+                              fontSize: 16,
+                              fontWeight: FontWeight.w700,
+                            ),
+                          ),
+                          SizedBox(height: 8),
+                          Text(
+                            currentNote.Content,
+                            style: TextStyle(
+                              overflow: TextOverflow.ellipsis,
+                              color: Colors.grey.shade200,
+                            ),
+                          ),
+                        ],
+                      ),
+                    ),
+                  );
+                }),
+              ),
+            ),
+          ],
+        ),
       ),
       floatingActionButton: FloatingActionButton(
-        backgroundColor: Color.fromARGB(255, 255, 204, 129),
         onPressed: () {
           Navigator.push(
             context,
             MaterialPageRoute(builder: (context) => CreateNote()),
           );
         },
-        child: Icon(Icons.add),
+        child: Icon(Icons.add_outlined),
       ),
     );
   }
