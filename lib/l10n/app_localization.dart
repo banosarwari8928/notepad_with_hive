@@ -93,6 +93,30 @@ abstract class AppLocalizations {
 
   /// A list of this localizations delegate's supported locales.
   static const List<Locale> supportedLocales = <Locale>[Locale('en')];
+
+  /// No description provided for @homepage.
+  ///
+  /// In en, this message translates to:
+  /// **'Hi welcome to homepage'**
+  String get homepage;
+
+  /// No description provided for @createnote_appbar.
+  ///
+  /// In en, this message translates to:
+  /// **'New Note'**
+  String get createnote_appbar;
+
+  /// No description provided for @title_hint.
+  ///
+  /// In en, this message translates to:
+  /// **'Title'**
+  String get title_hint;
+
+  /// No description provided for @content_hint.
+  ///
+  /// In en, this message translates to:
+  /// **'More details'**
+  String get content_hint;
 }
 
 class _AppLocalizationsDelegate
