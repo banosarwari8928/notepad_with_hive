@@ -10,7 +10,7 @@ void main() async {
   // ensureInitialized: For being sure that we initialize the database we call this function
   WidgetsFlutterBinding.ensureInitialized();
   await Hive.initFlutter();
-  await Hive.openBox('test'); //For making box
+  await Hive.openBox('notes'); //For making box
   runApp(
     ChangeNotifierProvider(
       create: (context) => ThemeProvider(),
