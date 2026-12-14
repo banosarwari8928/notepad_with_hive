@@ -14,13 +14,8 @@ class ThemeProvider extends ChangeNotifier {
     notifyListeners();
   }
 
-  void ToggleTheme() {
-    if (_themeData == lightMode) {
-      _themeData = darkMode;
-      notifyListeners();
-    } else {
-      _themeData = lightMode;
-      notifyListeners();
-    }
+  void ToggleTheme(String value) {
+    _themeData = value == 'dark' ? darkMode : lightMode;
+    notifyListeners();
   }
 }

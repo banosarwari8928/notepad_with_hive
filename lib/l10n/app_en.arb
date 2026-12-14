@@ -1,7 +1,7 @@
 
 {
   "@@locale": "en",
-  "homepageAppBar": "Notes",
+  "homepageAppBar": "Notes",     
   "homepageTitle": "All Notes",
   "homepageDescription": "Notes based on their priority",
   "drawerHeader": "Note",
