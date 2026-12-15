@@ -56,7 +56,7 @@ class _HomePageState extends State<HomePage> {
             SizedBox(height: 8),
             ListTile(
               title: Text(l10n.drawerCreate),
-              leading: Icon(Icons.note_add),
+              leading: Icon(Icons.add),
               onTap: () {
                 Navigator.push(
                   context,
@@ -67,7 +67,7 @@ class _HomePageState extends State<HomePage> {
             SizedBox(height: 8),
             ListTile(
               title: Text(l10n.drawerManage),
-              leading: Icon(Icons.manage_accounts_outlined),
+              leading: Icon(Icons.note_alt_rounded),
               onTap: () {},
             ),
             SizedBox(height: 8),
@@ -77,19 +77,19 @@ class _HomePageState extends State<HomePage> {
                 context.read<ThemeProvider>().ToggleTheme(value);
               },
               itemBuilder: (context) => [
-                PopupMenuItem(value: "dark", child: Text("Dark")),
+                PopupMenuItem(value: "dark", child: Text(l10n.dark_mode)),
 
-                PopupMenuItem(value: "light", child: Text("Light")),
+                PopupMenuItem(value: "light", child: Text(l10n.light_mode)),
               ],
               child: ListTile(
-                leading: Icon(Icons.dark_mode_outlined),
+                leading: Icon(Icons.mode),
                 title: Text(l10n.drawerTheme),
               ),
             ),
 
             ListTile(
               title: Text(l10n.drawerLang),
-              leading: Icon(Icons.language),
+              leading: Icon(Icons.language_sharp),
               onTap: () {
                 Navigator.pop(context);
               },

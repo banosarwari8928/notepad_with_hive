@@ -154,6 +154,18 @@ abstract class AppLocalizations {
   /// **'Language'**
   String get drawerLang;
 
+  /// No description provided for @dark_mode.
+  ///
+  /// In en, this message translates to:
+  /// **'Dark'**
+  String get dark_mode;
+
+  /// No description provided for @light_mode.
+  ///
+  /// In en, this message translates to:
+  /// **'Light'**
+  String get light_mode;
+
   /// No description provided for @createnote_appbar.
   ///
   /// In en, this message translates to:

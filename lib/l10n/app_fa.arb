@@ -9,6 +9,8 @@
   "drawerManage": "مدیریت یادداشت",
   "drawerTheme": "زمینه",
   "drawerLang": "زبان",
+  "dark_mode":"حالت شب",
+  "light_mode":"حالت روز",
             "createnote_appbar":"یادداشت جدید",
         "title_hint":"عنوان",
         "content_hint":"جزیات",

@@ -36,6 +36,12 @@ class AppLocalizationsPs extends AppLocalizations {
   String get drawerLang => 'زبان';
 
   @override
+  String get dark_mode => ' شپه';
+
+  @override
+  String get light_mode => 'روز';
+
+  @override
   String get createnote_appbar => 'یادداشت جدید';
 
   @override

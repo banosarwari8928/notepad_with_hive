@@ -36,6 +36,12 @@ class AppLocalizationsEn extends AppLocalizations {
   String get drawerLang => 'Language';
 
   @override
+  String get dark_mode => 'Dark';
+
+  @override
+  String get light_mode => 'Light';
+
+  @override
   String get createnote_appbar => 'Create New Note';
 
   @override

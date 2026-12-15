@@ -10,6 +10,8 @@
   "drawerManage": "Manage Note",
   "drawerTheme": "Theme",
   "drawerLang": "Language",
+  "dark_mode":"Dark",
+  "light_mode":"Light",
   "createnote_appbar": "Create New Note",
   "title_hint": "Title",
   "content_hint": "Content",
