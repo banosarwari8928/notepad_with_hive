@@ -3,7 +3,7 @@ import 'package:flutter/material.dart';
 ThemeData lightMode = ThemeData(
   colorScheme: ColorScheme.light(
     surface: Color(0xFFF8FAFC),
-    primary: Color(0xFF2563EB),
+    primary: Color.fromARGB(255, 127, 163, 243),
     secondary: Color(0xFF64748B),
     onSecondary: Colors.white,
     surfaceContainer: Color(0xFFF1F5F9),

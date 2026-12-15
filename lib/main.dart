@@ -30,7 +30,7 @@ class MyApp extends StatelessWidget {
     final themeProvider = context.watch<ThemeProvider>();
     return MaterialApp(
       theme: themeProvider.themeData,
-      locale: Locale("fa"),
+      locale: Locale("en"),
       supportedLocales: [Locale('en'), Locale('fa'), Locale('ps')],
       localizationsDelegates: [
         AppLocalizations.delegate,

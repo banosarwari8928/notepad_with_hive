@@ -166,6 +166,18 @@ abstract class AppLocalizations {
   /// **'Light'**
   String get light_mode;
 
+  /// No description provided for @grid.
+  ///
+  /// In en, this message translates to:
+  /// **'Grid View '**
+  String get grid;
+
+  /// No description provided for @list.
+  ///
+  /// In en, this message translates to:
+  /// **'List View '**
+  String get list;
+
   /// No description provided for @createnote_appbar.
   ///
   /// In en, this message translates to:

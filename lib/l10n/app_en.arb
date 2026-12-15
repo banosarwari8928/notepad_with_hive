@@ -12,6 +12,8 @@
   "drawerLang": "Language",
   "dark_mode":"Dark",
   "light_mode":"Light",
+  "grid":"Grid View ", 
+  "list":"List View ", 
   "createnote_appbar": "Create New Note",
   "title_hint": "Title",
   "content_hint": "Content",

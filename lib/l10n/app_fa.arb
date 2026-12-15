@@ -11,6 +11,8 @@
   "drawerLang": "زبان",
   "dark_mode":"حالت شب",
   "light_mode":"حالت روز",
+   "grid":" جدول وار ", 
+  "list":" لیست وار ", 
             "createnote_appbar":"یادداشت جدید",
         "title_hint":"عنوان",
         "content_hint":"جزیات",

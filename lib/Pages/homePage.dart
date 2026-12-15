@@ -27,8 +27,29 @@ class _HomePageState extends State<HomePage> {
   Widget build(BuildContext context) {
     dynamic l10n = AppLocalizations.of(context);
     return Scaffold(
-      appBar: AppBar(title: Text(l10n.homepageAppBar)),
-
+      appBar: AppBar(
+        title: Text(l10n.homepageAppBar),
+        //   actions: [
+        //     PopupMenuButton(
+        //       itemBuilder: (context) => [
+        //         PopupMenuItem(
+        //           child: Row(
+        //             children: [
+        //               Icon(Icons.grid_view, size: 16.0),
+        //               Text(l10n.grid),
+        //             ],
+        //           ),
+        //         ),
+        //         PopupMenuItem(
+        //           child: Row(
+        //             children: [Icon(Icons.list_alt, size: 16.0), Text(l10n.list)],
+        //           ),
+        //         ),
+        //       ],
+        //     ),
+        //   ],
+        //
+      ),
       drawer: Drawer(
         clipBehavior: Clip.antiAlias,
         child: Column(
@@ -155,7 +176,7 @@ class _HomePageState extends State<HomePage> {
             MaterialPageRoute(builder: (context) => CreateNote()),
           );
         },
-        child: Icon(Icons.note_add),
+        child: Icon(Icons.add),
       ),
     );
   }

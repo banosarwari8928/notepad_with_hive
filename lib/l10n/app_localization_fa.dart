@@ -42,6 +42,12 @@ class AppLocalizationsFa extends AppLocalizations {
   String get light_mode => 'حالت روز';
 
   @override
+  String get grid => ' جدول وار ';
+
+  @override
+  String get list => ' لیست وار ';
+
+  @override
   String get createnote_appbar => 'یادداشت جدید';
 
   @override

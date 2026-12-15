@@ -42,6 +42,12 @@ class AppLocalizationsEn extends AppLocalizations {
   String get light_mode => 'Light';
 
   @override
+  String get grid => 'Grid View ';
+
+  @override
+  String get list => 'List View ';
+
+  @override
   String get createnote_appbar => 'Create New Note';
 
   @override

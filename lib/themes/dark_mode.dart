@@ -7,7 +7,7 @@ ThemeData darkMode = ThemeData(
   colorScheme: const ColorScheme.dark(
     surface: Color(0xFF0F172A),
 
-    primary: Color(0xFF60A5FA),
+    primary: Color.fromARGB(255, 2, 83, 182),
 
     onPrimary: Color(0xFF0F172A),
 
